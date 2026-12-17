@@ -4,6 +4,11 @@
 
 ![Design Notes 封面，左侧在 iPad 上手绘减速器，右侧是 Mac 上的三维模型](assets/cover.jpg)
 
+<p align="center">
+  <a href="https://github.com/Milkdomeda/Design-Notes/issues/1"><strong>🚀 申请 Design Notes 内测</strong></a><br>
+  在招募帖下留言，说说你最想用它解决的一个机械设计问题。
+</p>
+
 <h1 align="center">边说，边画，边改。</h1>
 
 <p align="center">

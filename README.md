@@ -4,6 +4,11 @@
 
 ![Design Notes — a hand sketches a gearbox on iPad beside the 3D model on Mac](assets/cover.jpg)
 
+<p align="center">
+  <a href="https://github.com/Milkdomeda/Design-Notes/issues/1#english"><strong>🚀 Apply for the Design Notes beta</strong></a><br>
+  Leave a comment describing one mechanical design task you’d like to try.
+</p>
+
 <h1 align="center">Speak. Sketch. Refine.</h1>
 
 <p align="center">
