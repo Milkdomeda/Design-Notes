@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md" lang="en">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="RIGHTS.md">版权声明</a>
+  <a href="README.md" lang="en">English</a> &nbsp;·&nbsp; <strong>简体中文</strong> &nbsp;·&nbsp; <a href="RIGHTS.md">版权声明</a> &nbsp;·&nbsp; <a href="PRIVACY.md">隐私说明</a>
 </p>
 
 ![Design Notes 封面，左侧在 iPad 上手绘减速器，右侧是 Mac 上的三维模型](assets/cover.jpg)

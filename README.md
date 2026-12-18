@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>English</strong> &nbsp;·&nbsp; <a href="README_CN.md" lang="zh-CN">简体中文</a> &nbsp;·&nbsp; <a href="RIGHTS.md">Copyright</a>
+  <strong>English</strong> &nbsp;·&nbsp; <a href="README_CN.md" lang="zh-CN">简体中文</a> &nbsp;·&nbsp; <a href="RIGHTS.md">Copyright</a> &nbsp;·&nbsp; <a href="PRIVACY.md#english">Privacy</a>
 </p>
 
 ![Design Notes — a hand sketches a gearbox on iPad beside the 3D model on Mac](assets/cover.jpg)
