@@ -9,6 +9,8 @@
   Leave a comment describing one mechanical design task you’d like to try.
 </p>
 
+[Download Mac Connector](https://designnotes.pages.dev/en/) · Set up Text-to-CAD for [Codex](CAD.md#codex) or [WorkBuddy](CAD.md#workbuddy)
+
 <h1 align="center">Speak. Sketch. Refine.</h1>
 
 <p align="center">
@@ -74,6 +76,6 @@ Start with top and side views of the fixture. Sketch the tray and enclosure over
 
 **About the demos** · These silent clips combine iPad recordings, sketch replays and CAD animations. Transfers and mechanism motion are illustrated. Modeling time is condensed.
 
-**Project access** · Design Notes is a closed-source iPad app for multimodal CAD input. This showcase contains no application code, installers or CAD files. For a demo or licensing inquiry, open an issue with a short description of your use case. Please keep drawings and confidential details private.
+**Project access** · Design Notes is a closed-source iPad app for multimodal CAD input. The Mac Connector is available under Releases. The iPad app source and CAD files remain private. For a demo or licensing inquiry, open an issue with a short description of your use case. Please keep drawings and confidential details private.
 
 [Milkdomeda](https://github.com/Milkdomeda) &nbsp;·&nbsp; [Related project — AI Mechanical 3DCAD Design Agent](https://github.com/Milkdomeda/ai-mechanical-3dcad-design-agent) &nbsp;·&nbsp; [© 2026 Milkdomeda. All rights reserved.](RIGHTS.md)

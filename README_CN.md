@@ -9,6 +9,8 @@
   在招募帖下留言，说说你最想用它解决的一个机械设计问题。
 </p>
 
+[下载 Mac 连接器](https://designnotes.pages.dev/) · 为 [Codex](CAD_CN.md#codex) 或 [WorkBuddy](CAD_CN.md#workbuddy) 配置 Text-to-CAD
+
 <h1 align="center">边说，边画，边改。</h1>
 
 <p align="center">
@@ -74,6 +76,6 @@
 
 **演示说明**　无声动图由 iPad 录屏、笔迹回放和 CAD 动画剪辑而成。文件传输和机构运动以动画示意，建模等待时间已压缩。
 
-**项目体验**　Design Notes 是一款面向机械设计的多模态输入应用，采用闭源方式开发。本仓库仅作展示，不提供应用源码、安装包或 CAD 文件。如需预约演示或咨询授权，可在 Issues 中简述使用场景。请勿公开上传图纸或保密信息。
+**项目体验**　Design Notes 是一款面向机械设计的多模态输入应用，采用闭源方式开发。Mac 连接器可从 Releases 下载。iPad 应用源码和 CAD 文件未公开。如需预约演示或咨询授权，可在 Issues 中简述使用场景。请勿公开上传图纸或保密信息。
 
 [Milkdomeda](https://github.com/Milkdomeda) &nbsp;·&nbsp; [相关项目 · AI Mechanical 3DCAD Design Agent](https://github.com/Milkdomeda/ai-mechanical-3dcad-design-agent) &nbsp;·&nbsp; [© 2026 Milkdomeda 保留所有权利](RIGHTS.md)
