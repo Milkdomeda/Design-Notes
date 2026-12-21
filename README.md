@@ -9,7 +9,7 @@
   Leave a comment describing one mechanical design task you’d like to try.
 </p>
 
-[Download Mac Connector](https://designnotes.pages.dev/en/) · Set up Text-to-CAD for [Codex](CAD.md#codex) or [WorkBuddy](CAD.md#workbuddy)
+[Download Mac Connector](https://designnotes.pages.dev/en/) · Text-to-CAD setup and manual installation for [Codex](CAD.md#codex) or [WorkBuddy](CAD.md#workbuddy)
 
 <h1 align="center">Speak. Sketch. Refine.</h1>
 

@@ -9,7 +9,7 @@
   在招募帖下留言，说说你最想用它解决的一个机械设计问题。
 </p>
 
-[下载 Mac 连接器](https://designnotes.pages.dev/) · 为 [Codex](CAD_CN.md#codex) 或 [WorkBuddy](CAD_CN.md#workbuddy) 配置 Text-to-CAD
+[下载 Mac 连接器](https://designnotes.pages.dev/) · Text-to-CAD 一键配置与手动安装 · [Codex](CAD_CN.md#codex) · [WorkBuddy](CAD_CN.md#workbuddy)
 
 <h1 align="center">边说，边画，边改。</h1>
 

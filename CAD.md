@@ -6,6 +6,12 @@ Optional for 3D modeling. Pairing, archiving and text or image chat work without
 
 ## Codex
 
+### Set Up CAD in Connector
+
+Install Codex on your Mac first. In Connector 0.5.13 or later, choose Set Up CAD under Codex, then Start Setup. Before pairing, open Set Up 3D Modeling (Optional). No Terminal commands are needed. The first download is about 300 MB. Keep at least 3 GB free. When the modeling test passes, reopen Codex and choose Check Again in Connector. If the cube is green, skip the manual steps. Connector registers Text-to-CAD through the Codex desktop app’s own CLI. Avoid installing a second copy from the store.
+
+### Manual setup
+
 1. Open Plugins in the Mac app that runs Codex. Find text-to-cad by earthtojake, install it and make sure it is enabled. If it is already installed, check its switch first.
 
 2. In Terminal, check the command used by Connector. If the version appears, skip the installation step.
@@ -25,6 +31,12 @@ Optional for 3D modeling. Pairing, archiving and text or image chat work without
 [Text-to-CAD installation](https://github.com/earthtojake/text-to-cad/blob/main/docs/install.md#codex) · [Install uv](https://docs.astral.sh/uv/getting-started/installation/)
 
 ## WorkBuddy
+
+### Set Up CAD in Connector
+
+Install WorkBuddy on your Mac first. In Connector 0.5.13 or later, choose Set Up CAD under WorkBuddy, then Start Setup. Before pairing, open Set Up 3D Modeling (Optional). No Terminal commands are needed. The first download is about 300 MB. Keep at least 3 GB free. When the modeling test passes, reopen WorkBuddy and choose Check Again in Connector. If the cube is green, skip the manual steps. Connector installs the local cad skill and its command. After signing in, check that Skills allows automatic use. Accessibility access for sending messages is a separate choice.
+
+### Manual setup
 
 1. WorkBuddy uses a local skill and command. If cad is already in Skills, enable automatic use. Otherwise download the publisher’s latest ZIP below, unzip it and review skills/cad. Copy the entire cad folder, including references, into ~/.workbuddy/skills/ using Finder → Go → Go to Folder. Create missing folders and keep any existing installation.
 
@@ -46,6 +58,6 @@ Optional for 3D modeling. Pairing, archiving and text or image chat work without
 
 ## Verify on iPad
 
-A solid green cube means Connector found the local configuration. An orange outline links to setup. A question mark means the check was inconclusive. Recheck before reinstalling. For custom paths, verify the locations above.
+A green cube means Connector found the local configuration. An orange outline means setup needs attention. If the skill is disabled, enable it in the agent. A question mark means the check was inconclusive. Check again before reinstalling. Keep existing files when using custom paths.
 
 To test, send “A 50 × 30 × 5 mm plate with a centered Ø6 mm through hole” from the iPad and check the STEP file that comes back. Design requests default to modeling. Say “Discussion only, no model yet” to skip it. Missing critical details can prompt a question.
