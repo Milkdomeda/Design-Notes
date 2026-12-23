@@ -1,10 +1,12 @@
 # Design Notes 设计手记 · 隐私说明 / Privacy Notice
 
-[English](#english) · 生效范围为 iPad 测试版与配套的 Mac 端「设计手记连接器」。更新于 2026 年 12 月 22 日。
+[English](#english) · 生效范围为 iPad 测试版与配套的 Mac 端「设计手记连接器」。更新于 2026 年 12 月 23 日。
 
 ### 手记与权限
 
 笔迹、录音、转录、底图、附件和模型保存在 iPad 上。麦克风用于录音，语音识别在设备上完成，可能需下载语言资源。相机只用于扫码配对，本地网络用于发现和连接 Mac。可以在系统设置中更改权限。
+
+使用 Mac 补转或重新转录时，经你确认的录音会加密传至已配对的 Mac，在本地识别。连接器在处理结束后清理临时音频。这一步不会向智能体发送内容。分享转录诊断仅包含系统及构建版本、片段参数和识别状态，不含录音或文字。
 
 ### 存档与导出
 
@@ -36,11 +38,13 @@
 
 ## English
 
-Updated December 22, 2026. Applies to the iPad beta and its Design Notes Connector companion on Mac.
+Updated December 23, 2026. Applies to the iPad beta and its Design Notes Connector companion on Mac.
 
 ### Notes and permissions
 
 Your iPad stores strokes, recordings, transcripts, backgrounds, attachments and models. Speech recognition runs on device and may require a language download. The microphone records your narration, the camera scans pairing codes and local network access connects to your Mac. You can change permissions in Settings.
+
+If you choose Mac transcription, the approved audio is encrypted in transit to your paired Mac for local recognition. Connector removes temporary audio when processing ends. No content goes to an agent in this step. Shared diagnostics include only system and build versions, clip parameters and recognition status, without audio or transcripts.
 
 ### Archives and exports
 
